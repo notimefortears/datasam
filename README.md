@@ -31,10 +31,10 @@ All of this lives in a clean, interactive **Streamlit dashboard** ready to demo 
 | Capability | Details |
 |---|---|
 | **Auto Schema Detection** | Identifies date, metric, dimension, and ID columns without any configuration |
-| **Anomaly Ensemble** | Isolation Forest (ML) + Z-score (3σ) + IQR (1.5×) — flags a point only when ≥ 2 methods agree |
+| **Anomaly Ensemble** | Isolation Forest + Z-score (3σ) + IQR (1.5×) — flags a point only when ≥ 2 methods agree |
 | **Adaptive Forecasting** | Fits Holt-Winters (ETS) and ARIMA; picks the winner by holdout MAPE automatically |
 | **Cohort Analysis** | Monthly cohort retention matrix, heatmap visualisation, and cumulative LTV curve |
-| **NLP Insight Engine** | Synthesises all analyses into a structured, Markdown-exportable business report |
+| **Business Insight Engine** | Synthesises all analyses into a structured, Markdown-exportable business report |
 | **Multi-format Ingestion** | CSV, Excel (`.xlsx` / `.xls`), JSON — upload in the UI or point to a local path |
 | **Interactive Dashboard** | Five-tab Streamlit app with Plotly charts, KPI cards, and one-click report download |
 
@@ -101,7 +101,7 @@ datasam/
 │   │   ├── anomaly_detector.py     # Ensemble anomaly detection
 │   │   ├── forecaster.py           # Holt-Winters + ARIMA with auto-selection
 │   │   ├── cohort_analyzer.py      # Monthly cohort retention + LTV
-│   │   └── insight_generator.py    # Rule-based NLP report engine
+│   │   └── insight_generator.py    # Rule-based report engine
 │   └── visualizations/
 │       └── charts.py               # Plotly chart factory
 └── examples/
@@ -154,7 +154,7 @@ Produces a structured, business-language Markdown report covering:
 |---|---|
 | Dashboard | Streamlit |
 | Data processing | pandas, NumPy |
-| ML anomaly detection | scikit-learn (Isolation Forest) |
+| Statistical anomaly detection | scikit-learn (Isolation Forest) |
 | Statistical anomaly detection | SciPy (Z-score) |
 | Time-series modelling | statsmodels (ExponentialSmoothing, SARIMAX) |
 | Visualisation | Plotly |

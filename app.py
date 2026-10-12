@@ -103,9 +103,9 @@ if df is None:
     c1, c2, c3, c4 = st.columns(4)
     for col, val, lbl in [
         (c1, "3-Method", "Anomaly Ensemble"),
-        (c2, "Auto-ML", "Best-Model Forecasting"),
+        (c2, "Auto-Forecast", "Best-Model Forecasting"),
         (c3, "Zero Config", "Schema Auto-Detection"),
-        (c4, "NLP Report", "Business Insight Engine"),
+        (c4, "Business Report", "Business Insight Engine"),
     ]:
         with col:
             st.markdown(
@@ -177,7 +177,7 @@ with t_overview:
 with t_anomaly:
     st.subheader("Ensemble Anomaly Detection")
     st.caption(
-        "Isolation Forest (ML) + Z-score (3σ) + IQR (1.5×). "
+        "Isolation Forest + Z-score (3σ) + IQR (1.5×). "
         "A point is flagged only when **≥ 2 of 3** methods agree — minimising false positives."
     )
 
